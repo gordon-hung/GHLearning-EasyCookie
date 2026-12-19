@@ -188,10 +188,12 @@ public class AccountRepositoryTests
 		
 		// Assert
 		Assert.Equal(nameIdentifier, result);
+		// StackExchange.Redis 3.x：StringSetAsync(key, value, TimeSpan) 會繫結到 (RedisKey, RedisValue, Expiration, ValueCondition, CommandFlags) 多載
 		await fakeDatabase.Received(1).StringSetAsync(
 			key: Arg.Is<RedisKey>(key),
 			value: Arg.Is<RedisValue>("testuser"),
-			expiry: Arg.Is<TimeSpan>(t => t.TotalDays == 1),
+			expiry: Arg.Is<Expiration>(e => e.Equals((Expiration)TimeSpan.FromDays(1))),
+			when: Arg.Any<ValueCondition>(),
 			flags: Arg.Any<CommandFlags>());
 	}
 	[Fact]
