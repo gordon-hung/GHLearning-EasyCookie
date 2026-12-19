@@ -108,6 +108,7 @@ public class AccountsControllerTests
 		});
 		var client = factory.CreateClient();
 		var response = await client.DeleteAsync("/api/accounts/logout");
-		Assert.Equal(System.Net.HttpStatusCode.NotFound, response.StatusCode);
+		// .NET 10+：[ApiController] 端點未驗證時直接回 401，不再轉址至登入頁（原本因登入頁不存在而得到 404）
+		Assert.Equal(System.Net.HttpStatusCode.Unauthorized, response.StatusCode);
 	}
 }
