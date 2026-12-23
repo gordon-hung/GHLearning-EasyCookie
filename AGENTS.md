@@ -1,6 +1,6 @@
 # AGENTS.md
 
-Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-easycookie**.
+Instructions for AI coding agents (Codex, Claude Code, GitHub Copilot, Cursor and similar tools) working in **ghlearning-cookie-sample**.
 
 ## Read the README first
 
@@ -15,19 +15,19 @@ The README explains what this sample demonstrates, how it is organised and how t
 
 ## Repository facts
 
-- GitHub: `gordon-hung/ghlearning-easycookie`
-- Solution: `GHLearning.EasyCookie.sln`
+- GitHub: `gordon-hung/ghlearning-cookie-sample`
+- Solution: `GHLearning.CookieSample.sln`
 - Target framework: .NET 11 (`net11.0`), defined once in `Directory.Build.props` together with `ImplicitUsings` and `Nullable`. Do not add `<TargetFramework>` to individual project files.
 - Root namespace: `GHLearning.*`. Keep namespaces aligned with project and folder names.
 - Projects:
-  - `src/GHLearning.EasyCookie.Application/GHLearning.EasyCookie.Application.csproj` (library/app)
-  - `src/GHLearning.EasyCookie.Core/GHLearning.EasyCookie.Core.csproj` (library/app)
-  - `src/GHLearning.EasyCookie.Infrastructure/GHLearning.EasyCookie.Infrastructure.csproj` (library/app)
-  - `src/GHLearning.EasyCookie.SharedKernel/GHLearning.EasyCookie.SharedKernel.csproj` (library/app)
-  - `src/GHLearning.EasyCookie.WebApi/GHLearning.EasyCookie.WebApi.csproj` (web)
-  - `tests/GHLearning.EasyCookie.ApplicationTests/GHLearning.EasyCookie.ApplicationTests.csproj` (tests)
-  - `tests/GHLearning.EasyCookie.InfrastructureTests/GHLearning.EasyCookie.InfrastructureTests.csproj` (tests)
-  - `tests/GHLearning.EasyCookie.WebApiTests/GHLearning.EasyCookie.WebApiTests.csproj` (tests)
+  - `src/GHLearning.CookieSample.Application/GHLearning.CookieSample.Application.csproj` (library/app)
+  - `src/GHLearning.CookieSample.Core/GHLearning.CookieSample.Core.csproj` (library/app)
+  - `src/GHLearning.CookieSample.Infrastructure/GHLearning.CookieSample.Infrastructure.csproj` (library/app)
+  - `src/GHLearning.CookieSample.SharedKernel/GHLearning.CookieSample.SharedKernel.csproj` (library/app)
+  - `src/GHLearning.CookieSample.WebApi/GHLearning.CookieSample.WebApi.csproj` (web)
+  - `tests/GHLearning.CookieSample.ApplicationTests/GHLearning.CookieSample.ApplicationTests.csproj` (tests)
+  - `tests/GHLearning.CookieSample.InfrastructureTests/GHLearning.CookieSample.InfrastructureTests.csproj` (tests)
+  - `tests/GHLearning.CookieSample.WebApiTests/GHLearning.CookieSample.WebApiTests.csproj` (tests)
 
 ## Build and test
 

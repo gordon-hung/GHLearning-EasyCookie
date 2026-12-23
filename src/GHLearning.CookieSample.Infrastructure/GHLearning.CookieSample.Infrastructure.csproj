@@ -1,0 +1,16 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+	<ItemGroup>
+		<PackageReference Include="CorrelationId" Version="3.0.1" />
+		<FrameworkReference Include="Microsoft.AspNetCore.App" />
+		<PackageReference Include="SequentialGuid" Version="7.0.0" />
+		<PackageReference Include="StackExchange.Redis" Version="3.6.0" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<ProjectReference Include="..\GHLearning.CookieSample.Application\GHLearning.CookieSample.Application.csproj" />
+		<ProjectReference Include="..\GHLearning.CookieSample.Core\GHLearning.CookieSample.Core.csproj" />
+		<ProjectReference Include="..\GHLearning.CookieSample.SharedKernel\GHLearning.CookieSample.SharedKernel.csproj" />
+	</ItemGroup>
+
+</Project>
